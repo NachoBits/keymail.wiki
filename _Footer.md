@@ -1,1 +1,1 @@
-http://KeyMail.io
+http://keymail.io
